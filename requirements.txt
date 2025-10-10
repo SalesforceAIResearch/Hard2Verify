@@ -1,0 +1,5 @@
+openai==2.0.0
+torch==2.8.0
+vllm==0.10.2
+datasets==4.1.1
+scikit-learn==1.7.2
