@@ -47,7 +47,7 @@ python run_eval.py \
 ```
 @misc{pandit2025hard,
     title={Hard2Verify: A Step-Level Verification Benchmark for Open-Ended Frontier Math}, 
-    author={Shrey Pandit and Austin Xu and Xuan-Phi Nguyen and Yifei Ming and Caiming Xiong and Shafiq Joty},
+    author={Pandit, Shrey and Xu, Austin and Nguyen, Xuan-Phi and Ming, Yifei and Xiong, Caiming and Joty, Shafiq},
     year={2025},
     journal={arXiv preprint arXiv:2510.13744},
 }
