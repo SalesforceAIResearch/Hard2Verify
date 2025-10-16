@@ -2,7 +2,7 @@
 *Authors: Shrey Pandit&ast;, Austin Xu&ast;, Xuan-Phi Nguyen, Yifei Ming, Caiming Xiong, Shafiq Joty*
 
 This repository contains code for running evaluation for Hard2Verify
-- Paper:
+- Paper: https://arxiv.org/abs/2510.13744
 - Dataset: https://huggingface.co/datasets/Salesforce/Hard2Verify
 
 :warning: To prevent leakage and/or contamination, the data we uploaded to Huggingface is encrypted. The evaluation script automatically decrypts to a human readable format. Please do not upload unencrypted versions of the dataset to Huggingface!
@@ -45,4 +45,10 @@ python run_eval.py \
 
 ## Citation
 ```
+@misc{pandit2025hard,
+    title={Hard2Verify: A Step-Level Verification Benchmark for Open-Ended Frontier Math}, 
+    author={Shrey Pandit and Austin Xu and Xuan-Phi Nguyen and Yifei Ming and Caiming Xiong and Shafiq Joty},
+    year={2025},
+    journal={arXiv preprint arXiv:2510.13744},
+}
 ```
